@@ -1,0 +1,31 @@
+==================================
+       LINUX HEALTH CHECK
+==================================
+Date: Wed Dec 16 19:31:32 UTC 2026
+Hostname: 564c0ceb1523
+Operating System: Ubuntu 24.04.5 LTS
+
+========== CPU INFORMATION ==========
+CPU Cores: 12
+CPU Load Average: 0.06 0.03 0.00
+
+========== MEMORY INFORMATION ==========
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       675Mi       2.7Gi        26Mi       446Mi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+========== DISK INFORMATION ==========
+Filesystem      Size  Used Avail Use% Mounted on
+overlay        1007G  2.0G  954G   1% /
+tmpfs            64M     0   64M   0% /dev
+shm              64M     0   64M   0% /dev/shm
+C:\             375G  286G   90G  77% /project
+/dev/sdd       1007G  2.0G  954G   1% /etc/hosts
+tmpfs           4.0K     0  4.0K   0% /proc/acpi
+
+========== SYSTEM UPTIME ==========
+up 39 minutes
+
+==================================
+       HEALTH CHECK COMPLETE
+==================================
